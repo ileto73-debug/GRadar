@@ -43,16 +43,16 @@
  {
   "id": "hicp",
   "indicator": "Инфлация (ХИПЦ)",
-  "value": 5.9,
+  "value": 6.0,
   "unit": "% на год. база",
-  "period": "окт 2026, Евростат",
+  "period": "ное 2026, Евростат",
   "limit": 2.0,
   "warn": null,
   "rule": "max",
   "limit_label": "Цел на ЕЦБ за еврозоната",
   "source": "Евростат (автоматично)",
   "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table",
-  "period_key": "2026-10"
+  "period_key": "2026-11"
  },
  {
   "id": "gdp",
