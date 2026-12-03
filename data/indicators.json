@@ -73,14 +73,14 @@
   "indicator": "Безработица",
   "value": 3.4,
   "unit": "%",
-  "period": "сеп 2026, Евростат",
+  "period": "окт 2026, Евростат",
   "limit": 6.1,
   "warn": 5.0,
   "rule": "max",
   "limit_label": "Средно за ЕС (юли 2026)",
   "source": "Евростат (автоматично)",
   "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
-  "period_key": "2026-09"
+  "period_key": "2026-10"
  },
  {
   "id": "defence",

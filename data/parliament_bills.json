@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T00:12:17+00:00",
+ "checked": "2026-12-03T05:29:29+00:00",
  "source": "https://www.parliament.bg/api/v1/",
  "bills": [
   {
@@ -159,7 +159,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-653-01-51.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167648"
   },
   {
@@ -1510,7 +1510,7 @@
    {
     "L_Act_A_id": 49251,
     "L_Act_St_date": "2026-12-01",
-    "Pl_Sten_id": 1,
+    "Pl_Sten_id": 11204,
     "A_Cm_Stid": 0,
     "A_ns_C_id": null,
     "A_ns_CL_value": null,
@@ -1522,7 +1522,7 @@
    {
     "L_Act_A_id": 49251,
     "L_Act_St_date": "2026-12-01",
-    "Pl_Sten_id": 1,
+    "Pl_Sten_id": 11204,
     "L_Act_St_name": "обсъждане",
     "L_Act_St2_name": "зала първо гласуване"
    }
