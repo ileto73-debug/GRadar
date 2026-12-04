@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T05:29:29+00:00",
+ "checked": "2026-12-04T06:17:00+00:00",
  "source": "https://www.parliament.bg/api/v1/",
  "bills": [
   {
@@ -53,7 +53,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-653-16-11.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167668"
   },
   {
@@ -140,7 +140,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-653-11-16.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167664"
   },
   {
@@ -540,7 +540,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-654-01-173.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167631"
   },
   {
@@ -747,7 +747,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-62.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 18.11.2026",
+   "stage": "Приет – зала второ гласуване, 03.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167626"
   },
   {
@@ -868,7 +868,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-55.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 12.11.2026",
+   "stage": "Приет – зала второ гласуване, 03.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167610"
   },
   {
@@ -913,7 +913,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-57.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 13.11.2026",
+   "stage": "Приет – зала второ гласуване, 03.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167612"
   },
   {
