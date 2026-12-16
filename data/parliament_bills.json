@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T23:11:50+00:00",
+ "checked": "2026-12-16T01:27:59+00:00",
  "source": "https://www.parliament.bg/api/v1/",
  "bills": [
   {
@@ -32,6 +32,36 @@
    "url": "https://www.parliament.bg/bg/bills/ID/167688"
   },
   {
+   "id": 167686,
+   "title": "Законопроект за изменение и допълнение на Закона за Държавна агенция \"Национална сигурност\"",
+   "sign": "52-654-01-182",
+   "date": "2026-12-10",
+   "committees": [
+    "Комисия по правни въпроси",
+    "Комисия по вътрешна сигурност и обществен ред",
+    "Комисия за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
+    "Комисия за прякото участие на гражданите и взаимодействието с гражданското общество"
+   ],
+   "session": null,
+   "submitters": [
+    "БОЖИДАР ПЛАМЕНОВ БОЖАНОВ",
+    "АТАНАС ПЕТРОВ АТАНАСОВ",
+    "НАДЕЖДА ГЕОРГИЕВА ЙОРДАНОВА",
+    "ЕЛИСАВЕТА ДИМИТРОВА БЕЛОБРАДОВА",
+    "АЛЕКСАНДРА КРАСИМИРОВА СТЕРКОВА",
+    "АТАНАС ВЛАДИСЛАВОВ СЛАВОВ",
+    "ИВАЙЛО НИКОЛАЕВ МИРЧЕВ",
+    "ЛЮБЕН ИВАНОВ ИВАНОВ",
+    "АЛЕКСАНДЪР ДИМИТРОВ СИМИДЧИЕВ"
+   ],
+   "withdrawn": false,
+   "pdf": "https://www.parliament.bg/bills/52/52-654-01-182.pdf",
+   "adopted": false,
+   "dv": null,
+   "stage": "Внесен, в комисии",
+   "url": "https://www.parliament.bg/bg/bills/ID/167686"
+  },
+  {
    "id": 167687,
    "title": "Законопроект за изменение на Наказателно-процесуалния кодекс",
    "sign": "52-654-01-183",
@@ -54,7 +84,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-654-01-183.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167687"
   },
   {
@@ -115,7 +145,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-78.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Внесен, в комисии",
+   "stage": "Доклад на комисия",
    "url": "https://www.parliament.bg/bg/bills/ID/167678"
   },
   {
@@ -1005,9 +1035,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-62.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 03.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 112/2026",
+   "stage": "Приет и обнародван (ДВ бр. 112/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167626"
   },
   {
@@ -1126,9 +1156,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-55.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 03.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 112/2026",
+   "stage": "Приет и обнародван (ДВ бр. 112/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167610"
   },
   {
@@ -1171,9 +1201,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-57.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 03.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 112/2026",
+   "stage": "Приет и обнародван (ДВ бр. 112/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167612"
   },
   {
@@ -1406,25 +1436,6 @@
    "dv": null,
    "stage": "Приет – комисии първо гласуване, 15.10.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167601"
-  },
-  {
-   "id": 167600,
-   "title": "Общ законопроект за изменение и допълнение на Закона за здравето",
-   "sign": "52-653-15-16",
-   "date": "2026-10-15",
-   "committees": [
-    "Комисия по здравеопазването"
-   ],
-   "session": null,
-   "submitters": [
-    "Общ законопроект на комисия (обединява няколко проекта)"
-   ],
-   "withdrawn": false,
-   "pdf": "https://www.parliament.bg/bills/52/52-653-15-16.pdf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – комисии първо гласуване, 15.10.2026",
-   "url": "https://www.parliament.bg/bg/bills/ID/167600"
   }
  ],
  "debug_sample": {
