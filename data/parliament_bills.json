@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:51:47+00:00",
+ "checked": "2026-12-18T11:32:49+00:00",
  "source": "https://www.parliament.bg/api/v1/",
  "bills": [
   {
@@ -40,6 +40,40 @@
    "dv": null,
    "stage": "Внесен, в комисии",
    "url": "https://www.parliament.bg/bg/bills/ID/167691"
+  },
+  {
+   "id": 167689,
+   "title": "Законопроект за допълнение на Закона за данъците върху доходите на физическите лица",
+   "sign": "52-654-01-185",
+   "date": "2026-12-15",
+   "committees": [
+    "Комисия по бюджет и финанси",
+    "Комисия по икономическа политика, инвестиции и индустрия",
+    "Комисия по труда, демографската и социалната политика",
+    "Комисия по здравеопазването"
+   ],
+   "session": null,
+   "submitters": [
+    "ИВАЙЛО ВАЛЕНТИНОВ ШОТЕВ",
+    "СТОЮ ТЕОДОРОВ СТОЕВ",
+    "АСЕН ВАСКОВ ВАСИЛЕВ",
+    "ЙОРДАН ИВОВ ТЕРЗИЙСКИ",
+    "БОЙКО ИЛИЕВ РАШКОВ",
+    "БОГДАН ВАЛЕРИЕВ БОГДАНОВ",
+    "АЙЛИН НУРИДИН ПЕХЛИВАНОВА",
+    "ВЕНКО НИКОЛОВ САБРУТЕВ",
+    "ТАТЯНА СЛАВОВА СУЛТАНОВА-СИВЕВА",
+    "БОГОМИЛ ИВАНОВ ПЕТКОВ",
+    "МИРОСЛАВ НИКОЛАЕВ ИВАНОВ",
+    "ИВО ГЕОРГИЕВ МИХАЙЛОВ",
+    "НИКОЛАЙ ДЕНКОВ ДЕНКОВ"
+   ],
+   "withdrawn": false,
+   "pdf": "https://www.parliament.bg/bills/52/52-654-01-185.pdf",
+   "adopted": false,
+   "dv": null,
+   "stage": "Внесен, в комисии",
+   "url": "https://www.parliament.bg/bg/bills/ID/167689"
   },
   {
    "id": 167688,
@@ -123,7 +157,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-654-01-183.pdf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – комисии първо гласуване, 15.12.2026",
+   "stage": "Приет – зала второ гласуване, 18.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167687"
   },
   {
@@ -141,9 +175,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-02-24.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 10.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 113/2026",
+   "stage": "Приет и обнародван (ДВ бр. 113/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167684"
   },
   {
@@ -510,7 +544,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-72.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 01.12.2026",
+   "stage": "Приет – зала второ гласуване, 17.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167649"
   },
   {
@@ -530,7 +564,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-73.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 01.12.2026",
+   "stage": "Приет – зала второ гласуване, 17.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167650"
   },
   {
@@ -552,7 +586,7 @@
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-74.rtf",
    "adopted": false,
    "dv": null,
-   "stage": "Приет – зала първо гласуване, 01.12.2026",
+   "stage": "Приет – зала второ гласуване, 17.12.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167651"
   },
   {
@@ -948,9 +982,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-59.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 26.11.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 110/2026",
+   "stage": "Приет и обнародван (ДВ бр. 110/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167623"
   },
   {
@@ -969,9 +1003,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-63.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 26.11.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 110/2026",
+   "stage": "Приет и обнародван (ДВ бр. 110/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167627"
   },
   {
@@ -990,9 +1024,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-64.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 26.11.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 110/2026",
+   "stage": "Приет и обнародван (ДВ бр. 110/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167628"
   },
   {
@@ -1011,9 +1045,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-65.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 26.11.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 110/2026",
+   "stage": "Приет и обнародван (ДВ бр. 110/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167629"
   },
   {
@@ -1032,9 +1066,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-60.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 27.11.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 110/2026",
+   "stage": "Приет и обнародван (ДВ бр. 110/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167624"
   },
   {
@@ -1054,9 +1088,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-61.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 08.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 113/2026",
+   "stage": "Приет и обнародван (ДВ бр. 113/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167625"
   },
   {
@@ -1422,40 +1456,6 @@
    "dv": null,
    "stage": "Приет – зала първо гласуване, 18.11.2026",
    "url": "https://www.parliament.bg/bg/bills/ID/167604"
-  },
-  {
-   "id": 167596,
-   "title": "Законопроект за изменение и допълнение на Закона за устройство на територията",
-   "sign": "52-654-01-166",
-   "date": "2026-10-15",
-   "committees": [
-    "Комисия по регионална политика, благоустройство и местно самоуправление",
-    "Комисия по отбрана",
-    "Комисия по вътрешна сигурност и обществен ред",
-    "Комисия за контрол над службите за сигурност, прилагането и използването на специалните разузнавателни средства и достъпа до данните по Закона за електронните съобщения",
-    "Комисия по земеделието, храните и горите"
-   ],
-   "session": null,
-   "submitters": [
-    "ИВАН ТОДОРОВ ЛАЛОВ",
-    "ГАЛИН НЕДЕЛЧЕВ ДУРЕВ",
-    "ХРИСТО СИМЕОНОВ СИМЕОНОВ",
-    "АЛЕКСАНДЪР РОМАНОВ УЗУНОВ",
-    "ЦВЕТОМИР МИЛОТИНОВ ЦВЕТАНОВ",
-    "ЖИВКА ДОЧЕВА БУЧУКОВСКА",
-    "ДИМИТЪР САШЕВ ТОДОРОВ",
-    "ДАНАИЛ ЛАЛЕВ ПЕТКОВ",
-    "ГЕОРГИ АЛЕКСАНДРОВ ЧАКЪРОВ",
-    "ИВАЙЛО ВАЛЕРИЕВ ПЕТРОВ",
-    "РАШКО ГЕОРГИЕВ ДИНКОВ",
-    "МАРТИН МАРИОВ ЖЛЯБИНКОВ"
-   ],
-   "withdrawn": false,
-   "pdf": "https://www.parliament.bg/bills/52/52-654-01-166.pdf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Внесен, в комисии",
-   "url": "https://www.parliament.bg/bg/bills/ID/167596"
   }
  ],
  "debug_sample": {
@@ -1470,9 +1470,44 @@
     "A_ns_CL_value": "Комисия по правни въпроси",
     "L_Act_St_name": "приет",
     "L_Act_St2_name": "комисии първо гласуване"
+   },
+   {
+    "L_Act_A_id": 49459,
+    "L_Act_St_date": "2026-12-18",
+    "Pl_Sten_id": 0,
+    "A_Cm_Stid": 0,
+    "A_ns_C_id": null,
+    "A_ns_CL_value": null,
+    "L_Act_St_name": "внесен",
+    "L_Act_St2_name": "зала първо гласуване"
+   },
+   {
+    "L_Act_A_id": 49462,
+    "L_Act_St_date": "2026-12-18",
+    "Pl_Sten_id": 0,
+    "A_Cm_Stid": 0,
+    "A_ns_C_id": null,
+    "A_ns_CL_value": null,
+    "L_Act_St_name": "внесен",
+    "L_Act_St2_name": "зала второ гласуване"
    }
   ],
-  "steno_hall": [],
+  "steno_hall": [
+   {
+    "L_Act_A_id": 49461,
+    "L_Act_St_date": "2026-12-18",
+    "Pl_Sten_id": 1,
+    "L_Act_St_name": "обсъждане",
+    "L_Act_St2_name": "зала първо гласуване"
+   },
+   {
+    "L_Act_A_id": 49464,
+    "L_Act_St_date": "2026-12-18",
+    "Pl_Sten_id": 1,
+    "L_Act_St_name": "обсъждане",
+    "L_Act_St2_name": "зала второ гласуване"
+   }
+  ],
   "imp_list_min": [],
   "stan_list": [
    {
