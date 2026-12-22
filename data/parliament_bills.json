@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T13:26:35+00:00",
+ "checked": "2026-12-22T12:55:03+00:00",
  "source": "https://www.parliament.bg/api/v1/",
  "bills": [
   {
@@ -582,9 +582,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-653-01-51.pdf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 08.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 115/2026",
+   "stage": "Приет и обнародван (ДВ бр. 115/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167648"
   },
   {
@@ -666,9 +666,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-68.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 09.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 115/2026",
+   "stage": "Приет и обнародван (ДВ бр. 115/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167642"
   },
   {
@@ -686,9 +686,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-70.rtf",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 09.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 115/2026",
+   "stage": "Приет и обнародван (ДВ бр. 115/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167644"
   },
   {
@@ -728,9 +728,9 @@
    ],
    "withdrawn": false,
    "pdf": "https://www.parliament.bg/bills/52/52-602-01-71.docx",
-   "adopted": false,
-   "dv": null,
-   "stage": "Приет – зала второ гласуване, 11.12.2026",
+   "adopted": true,
+   "dv": "ДВ бр. 115/2026",
+   "stage": "Приет и обнародван (ДВ бр. 115/2026)",
    "url": "https://www.parliament.bg/bg/bills/ID/167645"
   },
   {
